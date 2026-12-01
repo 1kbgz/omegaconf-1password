@@ -1,6 +1,6 @@
 # Changes here will be overwritten by Copier
-_commit: 25897a2
-_src_path: /Users/timkpaine/Developer/projects/templates/base
+_commit: 5ff720b
+_src_path: https://github.com/python-project-templates/base.git
 add_docs: false
 add_extension: python
 add_wiki: false
