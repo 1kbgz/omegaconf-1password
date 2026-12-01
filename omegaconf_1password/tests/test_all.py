@@ -69,7 +69,7 @@ def call_count(calls: Path) -> int:
 
 
 def test_version():
-    assert __version__
+    assert __version__  # ty: ignore[redundant-condition]
 
 
 def test_reads_a_reference(op_stub):
@@ -79,7 +79,7 @@ def test_reads_a_reference(op_stub):
 def test_rejects_anything_that_is_not_a_reference(op_stub):
     for bad in ("Vault/Item/credential", "https://example.com", "", None):
         with pytest.raises(OnePasswordError, match="secret reference"):
-            op_read(bad)
+            op_read(bad)  # ty: ignore[invalid-argument-type]
     assert call_count(op_stub) == 0, "a malformed reference should never shell out"
 
 
